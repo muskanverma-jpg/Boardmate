@@ -1,0 +1,6 @@
+{
+  "name": "BoardMate – Smart Exam Planner",
+  "description": "Smart board exam planner for Class 10–12 students with live countdowns, CBSE presets, syllabus tracking, daily study schedules, Pomodoro timer, and calendar export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
